@@ -401,9 +401,10 @@ risk_overlay:
   max_risk_leverage: 20.0
 instrument_weights:
   KR3: 0.25
-  V2X: 0.25
+#  V2X: 0.25
   EUR_micro: 0.25
   SP500_micro: 0.25
+  US2: 0.25
 forecast_weights:
   KR3:
     accel16: 0.0
@@ -569,11 +570,53 @@ forecast_weights:
     skewabs365: 0.025
     skewrv180: 0.025
     skewrv365: 0.025
+  US2:
+    accel16: 0.031
+    accel32: 0.031
+    accel64: 0.031
+    assettrend16: 0.021
+    assettrend2: 0.01
+    assettrend32: 0.021
+    assettrend4: 0.01
+    assettrend64: 0.021
+    assettrend8: 0.021
+    breakout10: 0.0
+    breakout160: 0.052
+    breakout20: 0.01
+    breakout320: 0.052
+    breakout40: 0.041
+    breakout80: 0.041
+    carry10: 0.026
+    carry125: 0.031
+    carry30: 0.026
+    carry60: 0.031
+    momentum16: 0.021
+    momentum32: 0.031
+    momentum4: 0.0
+    momentum64: 0.031
+    momentum8: 0.016
+    mrinasset1000: 0.052
+    normmom16: 0.021
+    normmom2: 0.0
+    normmom32: 0.021
+    normmom4: 0.01
+    normmom64: 0.021
+    normmom8: 0.021
+    relcarry: 0.052
+    relmomentum10: 0.0
+    relmomentum20: 0.021
+    relmomentum40: 0.031
+    relmomentum80: 0.041
+    skewabs180: 0.026
+    skewabs365: 0.026
+    skewrv180: 0.026
+    skewrv365: 0.026
 forecast_div_multiplier:
   KR3: 1.8846647325247878
   V2X: 1.6226404672702985
   EUR_micro: 1.858974667756371
   SP500_micro: 1.8042775498262082
+  US2: 1.9250174107013465
 
 #forecast_mapping:
 #  EUR_micro:
